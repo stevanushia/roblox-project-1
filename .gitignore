@@ -1,0 +1,15 @@
+# Roblox Studio binaries & lock files
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Package manager outputs
+Packages/
+ServerPackages/
+DevPackages/
+
+# Generated sourcemaps & OS files
+sourcemap.json
+.DS_Store
+Thumbs.db
