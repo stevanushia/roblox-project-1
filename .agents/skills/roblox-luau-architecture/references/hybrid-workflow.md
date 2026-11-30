@@ -23,3 +23,7 @@ Follow this loop when building and verifying features in Roblox Studio:
 5. **Save Responsibly:**
    - Do **not** call `save_place` after every individual edit (each cloud save creates a new place version).
    - Call `save_place` only when the user asks to save or at the end of a completed Studio-side milestone.
+
+6. **Multi-Developer Team Create + Rojo Caution:**
+   - Never have two collaborators connect `rojo serve` from different Git branches to the **same** live Team Create place simultaneously.
+   - Use feature branches + Pull Requests on GitHub, test isolated branches via `rojo build -o local-test.rbxl` or a personal test place, and coordinate when syncing `main` to the shared Team Create place. See `CONTRIBUTING.md`.
